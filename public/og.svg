@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0c0b0a"/>
+  <g transform="translate(50 0) rotate(4 900 300)">
+    <path d="M760 60h320v520l-26.700-20-26.600 20-26.700-20-26.700 20-26.600-20-26.700 20-26.700-20-26.600 20-26.700-20-26.700 20-26.600-20-26.700 20z" fill="#f4f0e6"/>
+    <g stroke="#0c0b0a" stroke-width="6" stroke-linecap="round">
+      <path d="M800 130h240M800 180h240M800 230h150M800 330h240M800 380h110M800 430h200"/>
+    </g>
+    <rect x="800" y="262" width="240" height="34" fill="#e9ff4a"/>
+    <path d="M808 279h224" stroke="#0c0b0a" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="80" y="245" font-family="Georgia, serif" font-size="74" fill="#f4f0e6">Walk into your</text>
+  <text x="80" y="330" font-family="Georgia, serif" font-size="74" fill="#f4f0e6">review <tspan font-style="italic" fill="#e9ff4a">with receipts.</tspan></text>
+  <text x="84" y="420" font-family="ui-monospace, Menlo, monospace" font-size="26" letter-spacing="3" fill="#8f887a">EVERY CLAIM LINKED TO PROOF</text>
+  <text x="84" y="550" font-family="ui-monospace, Menlo, monospace" font-size="26" letter-spacing="6" fill="#f4f0e6">RECEIPTS</text>
+</svg>
