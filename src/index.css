@@ -222,6 +222,30 @@
     outline: none;
     border-color: var(--color-ink);
   }
+  /* Text areas on paper: grow with their text, no resize grip, and an ink scrollbar
+     only once the text is very long, instead of the browser's white one. */
+  textarea.field {
+    resize: none;
+    field-sizing: content;
+    max-height: 30rem;
+    overflow-y: auto;
+    color-scheme: light;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(12 11 10 / 0.35) transparent;
+  }
+  textarea.field::-webkit-scrollbar {
+    width: 6px;
+  }
+  textarea.field::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  textarea.field::-webkit-scrollbar-thumb {
+    background: rgb(12 11 10 / 0.35);
+    border-radius: 3px;
+  }
+  textarea.field::-webkit-resizer {
+    display: none;
+  }
 
   .outline-numeral {
     color: transparent;

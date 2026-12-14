@@ -248,7 +248,7 @@ export default function Landing() {
                   </button>
                 </span>
                 <textarea
-                  className="field mt-1 min-h-[9.5rem] resize-y leading-relaxed"
+                  className="field mt-1 min-h-[9.5rem] leading-relaxed"
                   name="rubric"
                   value={rubric}
                   onChange={(e) => setRubric(e.target.value)}
@@ -261,7 +261,7 @@ export default function Landing() {
                 <label className="mt-5 block">
                   <span className="label opacity-60">Receipts that aren't on public GitHub</span>
                   <textarea
-                    className="field mt-1 min-h-[5.5rem] resize-y leading-relaxed"
+                    className="field mt-1 min-h-[5.5rem] leading-relaxed"
                     name="extra"
                     value={extra}
                     onChange={(e) => setExtra(e.target.value)}
